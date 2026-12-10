@@ -1,3 +1,7 @@
+% =====================================================================
+%  secciones/03-contexto/construccion.tex
+%  Responsable: David Peña
+% =====================================================================
 Una red neuronal esta conformada por neuronas, capas y funciones de
 activación. A lo largo de la construcción iremos revisando cada uno
 de sus elementos. Veremos como una red neuronal esta caracterizada
@@ -12,7 +16,7 @@ se acumulan en el núcleo y sale otra descarga, con intensidad no necesariamente
 parecida a la recibida, por el axón hacia otras neuronas. Esto, en
 conjunto a herramientas como las netes y el perceptron desarrollaron
 el concepto actual de una neurona.
-\begin{definition}[Neurona]
+\begin{definicion}[Neurona]
  Sea $\mathbf{x}=\left[x_{1},\ldots,x_{d}\right]^{\top},\mathbf{w}=\left[w_{1},\ldots,w_{d}\right]\in\mathbb{R}^{d}$,
 $b\in\REAL$ y el parámetro $\theta=\left(\VECTOR w,b\right)\in\REAL^{d+1}$.
 Una neurona $\eta\left(\cdot,\theta\right):\REAL^{d}\to\REAL$ se
@@ -21,7 +25,7 @@ representa con
 \eta\left(\VECTOR x,\theta,f\right)=f\left(\sum^{d}_{i=1}w_{i}x_{i}+b\right),
 \]
 donde $f:\REAL\to\REAL$.
-\end{definition}
+\end{definicion}
 
 Revisando la definición y el funcionamiento simplificado de una neurona
 podemos relacionar el vector de entrada $\mathbf{x}$ con la descarga,

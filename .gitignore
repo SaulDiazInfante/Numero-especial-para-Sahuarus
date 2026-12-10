@@ -1,0 +1,17 @@
+# Archivos auxiliares de LaTeX (Overleaf los genera al compilar)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.tdo
+main.pdf
+# Sistema
+.DS_Store
+__MACOSX/

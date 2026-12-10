@@ -1,3 +1,7 @@
+% =====================================================================
+%  secciones/03-contexto/notacion.tex
+%  Responsable: David Peña
+% =====================================================================
 En esta sección comenzaremos a dar nombre y forma a algunos conceptos
 que usaremos más adelante. 
 
@@ -180,11 +184,11 @@ de intentos (El número de datos en $\TESTSET$, $N$)
 \Lambda\left(\TESTSET,\DATASET_{\text{pred}},f\right)=\dfrac{1}{N}\sum^{N}_{n=1}\ell\left(\left(\VECTOR x_{n},\VECTOR y_{n}\right),\left(\VECTOR x_{n},f\left(\VECTOR x_{n}\right)\right)\right),
 \]
 donde $\TESTSET=\left\{ \left(\VECTOR x_{n},\VECTOR y_{n}\right)\right\} ^{N}_{n=1},\DATASET_{\text{pred}}\left(f\right)=\left\{ \left(\VECTOR x_{n},f\left(\VECTOR x_{n}\right)\right)\right\} ^{N}_{n=1}.$
-\begin{remark}
+\begin{observacion}
 Los conjuntos de entrenamiento y validación siempre son finitos. Por
 lo tanto, a menos que se espefique asuma que $\TESTSET\equiv\TESTSET^{N},\TRAINSET\equiv\TRAINSET^{L},\DATASET_{\text{pred}}\equiv\DATASET^{N}_{\text{pred}}$
 con $N$ y $L$ numeros enteros. 
-\end{remark}
+\end{observacion}
 
 La Notación va a presentarse en dos partes. La primera para entender
 la construcción y la segunda para poder introducir los Teoremas de
