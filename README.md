@@ -1,5 +1,9 @@
 # El teorema de aproximación universal de Cybenko — SahuarUS
 
+> **Repositorio archivado (14-dic-2026).** El manuscrito y el código ahora viven en
+> [SaulDiazInfante/cybenko-ejemplos](https://github.com/SaulDiazInfante/cybenko-ejemplos),
+> que se sincroniza con Overleaf mediante showyourwork. Este repo queda solo como respaldo.
+
 Manuscrito para el número especial de la revista **SahuarUS** (Universidad de Sonora).
 Cierre: **15 de enero de 2027**. Extensión objetivo: unas 20 páginas.
 
